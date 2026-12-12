@@ -57,4 +57,5 @@ This repository contains a collection of cheat sheets I’ve personally written 
 - [GitLab](https://ikabbash.notion.site/GitLab-231cab7510768082b90dc915ddf74fa0)
 - [Kafka](https://ikabbash.notion.site/Kafka-2bccab751076808389dbf6385ffd74b5)
 - [Databricks](https://ikabbash.notion.site/Databricks-432cab7510768087a0f5f8cb5359011f)
+- [Azure Databricks](https://ikabbash.notion.site/Azure-Databricks-433cab751076806dab0bf94df0290c5b)
 - [Soft Skills](https://app.notion.com/p/ikabbash/Soft-Skills-304cab75107680f9840cccb543f3f4e4)
